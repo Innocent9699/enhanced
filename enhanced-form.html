@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Innocent Wawira's Online Fitness Course</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 2rem;
+      line-height: 1.6;
+      max-width: 800px;
+    }
+    h1, h2 {
+      color: #2c3e50;
+    }
+    table, th, td {
+      border: 1px solid #ccc;
+      border-collapse: collapse;
+      padding: 8px;
+    }
+    form {
+      margin-top: 2rem;
+      padding: 1rem;
+      border: 1px solid #aaa;
+      background: #f9f9f9;
+    }
+    fieldset {
+      margin-bottom: 1rem;
+    }
+    label {
+      display: block;
+      margin: 0.5rem 0 0.2rem;
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 0.5rem;
+      margin-bottom: 1rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Innocent Wawira's Online Fitness Course</h1>
+    <p>Welcome to your journey toward a healthier lifestyle! Explore our course schedule, learn top exercises, and register below.</p>
+  </header>
+
+  <section>
+    <h2>Top Fitness Exercises</h2>
+    <ul>
+      <li>Push-Ups</li>
+      <li>Squats</li>
+      <li>Planks</li>
+      <li>Jumping Jacks</li>
+      <li>Burpees</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Fitness Course Schedule</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Week</th>
+          <th>Focus Area</th>
+          <th>Workout Plan</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>1</td>
+          <td>Strength Training</td>
+          <td>Upper Body Workouts</td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>Cardio</td>
+          <td>High-Intensity Intervals</td>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td>Core & Flexibility</td>
+          <td>Yoga & Stretching</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>Watch & Listen</h2>
+    <figure>
+      <img src="https://via.placeholder.com/600x300?text=Fitness+Image" alt="Fitness demonstration" width="100%">
+      <figcaption>Figure 1: Home workout setup example.</figcaption>
+    </figure>
+
+    <audio controls>
+      <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+    </audio>
+
+    <video controls width="100%" poster="https://via.placeholder.com/600x300?text=Workout+Video">
+      <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+  </section>
+
+  <section>
+    <h2>Register for the Online Fitness Course</h2>
+    <form action="#" method="post">
+      
+      <fieldset>
+        <legend>Personal Information</legend>
+
+        <label for="fullname">Full Name</label>
+        <input type="text" id="fullname" name="fullname" required placeholder="Innocent Wawira" value="Innocent Wawira" minlength="3" autocomplete="name">
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" required placeholder="innocentwawira9@gmail.com" value="innocentwawira9@gmail.com" autocomplete="email">
+
+        <label for="birthdate">Birthdate</label>
+        <input type="date" id="birthdate" name="birthdate" required>
+
+      </fieldset>
+
+      <fieldset>
+        <legend>Account Preferences</legend>
+
+        <label for="username">Preferred Username</label>
+        <input type="text" id="username" name="username" required minlength="4" maxlength="12" pattern="[A-Za-z0-9]+" title="Alphanumeric only. No spaces.">
+
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" required minlength="6" autocomplete="new-password">
+
+        <label for="confirm-password">Confirm Password</label>
+        <input type="password" id="confirm-password" name="confirm-password" required minlength="6" autocomplete="new-password">
+
+      </fieldset>
+
+      <fieldset>
+        <legend>Fitness Preferences</legend>
+
+        <label for="goal">Your Fitness Goal</label>
+        <select id="goal" name="goal" required>
+          <option value="">-- Select a goal --</option>
+          <option value="lose-weight">Lose Weight</option>
+          <option value="build-muscle">Build Muscle</option>
+          <option value="flexibility">Improve Flexibility</option>
+          <option value="endurance">Increase Endurance</option>
+        </select>
+
+        <label for="bio">Why do you want to join?</label>
+        <textarea id="bio" name="bio" rows="4" maxlength="300" placeholder="Share your motivation..."></textarea>
+
+        <label>
+          <input type="checkbox" name="terms" required>
+          I agree to the <a href="#">terms and conditions</a>
+        </label>
+
+      </fieldset>
+
+      <button type="submit">Join the Fitness Course</button>
+
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Innocent Wawira's Fitness Program. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
